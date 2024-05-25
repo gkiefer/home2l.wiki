@@ -1,7 +1,7 @@
 FAQ
 ===
 
-contributed by Axel Josef Rau
+by Axel Josef Rau
 
 
 Building the software
