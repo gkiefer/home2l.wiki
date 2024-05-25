@@ -1,7 +1,4 @@
-FAQ
-===
-
-by Axel Josef Rau
+This page has been contributed by Axel Josef Rau.
 
 
 Building the software
